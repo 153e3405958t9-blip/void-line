@@ -1,0 +1,2958 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VOID LINE | Official Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Tahoma,sans-serif;
+    background:#f5f5f5;
+    color:#111;
+    overflow-x:hidden;
+}
+
+button,input,select{
+    font-family:inherit;
+}
+
+/* ================= TOP BAR ================= */
+
+.topbar{
+    background:#050505;
+    color:#fff;
+    text-align:center;
+    padding:10px;
+    font-size:13px;
+    letter-spacing:.5px;
+}
+
+.topbar span{
+    color:#bdbdbd;
+    font-weight:bold;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    min-height:78px;
+    padding:12px 5%;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+
+    background:rgba(255,255,255,.96);
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid #ddd;
+}
+
+.logo{
+    color:#080808;
+    font-size:27px;
+    font-weight:1000;
+    letter-spacing:3px;
+    white-space:nowrap;
+}
+
+.logo span{
+    color:#777;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+nav a{
+    color:#333;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+    transition:.25s;
+}
+
+nav a:hover{
+    color:#888;
+}
+
+.header-actions{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.search input{
+    width:180px;
+    height:41px;
+
+    border:1px solid #ccc;
+    border-radius:4px;
+
+    background:#fafafa;
+    padding:0 14px;
+
+    outline:none;
+}
+
+.search input:focus{
+    border-color:#111;
+}
+
+.cart-button{
+    height:41px;
+
+    border:0;
+    border-radius:4px;
+
+    background:#080808;
+    color:#fff;
+
+    padding:0 18px;
+
+    cursor:pointer;
+    font-weight:bold;
+
+    transition:.25s;
+}
+
+.cart-button:hover{
+    background:#555;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:600px;
+
+    display:flex;
+    align-items:center;
+
+    padding:70px 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(245,245,245,.98) 0%,
+            rgba(245,245,245,.92) 35%,
+            rgba(245,245,245,.25) 100%
+        ),
+        url("118.jpg") center/cover;
+}
+
+.hero-content{
+    max-width:650px;
+}
+
+.hero-label{
+    display:inline-block;
+
+    background:#090909;
+    color:#fff;
+
+    padding:9px 16px;
+    border-radius:3px;
+
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:65px;
+    line-height:1;
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    display:block;
+    color:#777;
+}
+
+.hero p{
+    color:#555;
+    font-size:18px;
+    line-height:1.9;
+
+    max-width:550px;
+
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.primary-btn,
+.whatsapp-btn{
+    display:inline-block;
+
+    padding:14px 30px;
+
+    border-radius:4px;
+
+    text-decoration:none;
+    font-weight:bold;
+
+    transition:.25s;
+}
+
+.primary-btn{
+    background:#080808;
+    color:#fff;
+}
+
+.primary-btn:hover{
+    background:#444;
+    transform:translateY(-2px);
+}
+
+.whatsapp-btn{
+    background:#25D366;
+    color:#fff;
+}
+
+.whatsapp-btn:hover{
+    background:#1ebe5d;
+    transform:translateY(-2px);
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+    background:#fff;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    border-bottom:1px solid #ddd;
+}
+
+.feature{
+    text-align:center;
+    padding:28px 15px;
+
+    border-left:1px solid #eee;
+}
+
+.feature:last-child{
+    border-left:0;
+}
+
+.feature-icon{
+    font-size:27px;
+    margin-bottom:9px;
+}
+
+.feature h3{
+    font-size:15px;
+    margin-bottom:7px;
+}
+
+.feature p{
+    color:#888;
+    font-size:12px;
+}
+
+/* ================= SECTION ================= */
+
+.section{
+    padding:85px 6%;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:42px;
+}
+
+.section-heading small{
+    color:#777;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.section-heading h2{
+    font-size:38px;
+    margin:12px 0;
+    letter-spacing:1px;
+}
+
+.section-heading p{
+    color:#888;
+}
+
+/* ================= FILTER ================= */
+
+.filters{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+
+    gap:10px;
+    margin-bottom:35px;
+}
+
+.filter-btn{
+    border:1px solid #ccc;
+    background:#fff;
+    color:#444;
+
+    padding:10px 22px;
+
+    border-radius:4px;
+
+    cursor:pointer;
+    transition:.25s;
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+    background:#080808;
+    color:#fff;
+    border-color:#080808;
+}
+
+/* ================= PRODUCTS ================= */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+}
+
+.product{
+    background:#fff;
+
+    border:1px solid #ddd;
+    border-radius:6px;
+
+    overflow:hidden;
+
+    transition:.3s;
+}
+
+.product:hover{
+    transform:translateY(-7px);
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.11);
+
+    border-color:#999;
+}
+
+.product-image{
+    height:340px;
+    background:#eee;
+
+    position:relative;
+    overflow:hidden;
+}
+
+.product-image img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.5s;
+}
+
+.product:hover img{
+    transform:scale(1.04);
+}
+
+.badge{
+    position:absolute;
+
+    top:13px;
+    right:13px;
+
+    background:#080808;
+    color:#fff;
+
+    padding:7px 11px;
+
+    border-radius:3px;
+
+    font-size:10px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.product-info{
+    padding:18px;
+}
+
+.product-info h3{
+    font-size:17px;
+    margin-bottom:10px;
+}
+
+.winter{
+    color:#555;
+    font-size:13px;
+    font-weight:bold;
+
+    margin-bottom:10px;
+}
+
+.fit{
+    background:#f6f6f6;
+
+    border:1px solid #e1e1e1;
+
+    border-radius:4px;
+
+    padding:9px;
+
+    text-align:center;
+
+    color:#555;
+    font-size:12px;
+
+    margin-bottom:10px;
+}
+
+.special{
+    background:#fafafa;
+
+    border:1px dashed #999;
+
+    color:#555;
+
+    border-radius:4px;
+
+    padding:9px;
+
+    text-align:center;
+
+    font-size:12px;
+
+    margin-bottom:15px;
+}
+
+.price-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    margin-bottom:14px;
+}
+
+.old-price{
+    color:#999;
+    text-decoration:line-through;
+    font-size:13px;
+}
+
+.new-price{
+    color:#111;
+    font-size:21px;
+    font-weight:900;
+}
+
+.add-button{
+    width:100%;
+
+    border:0;
+
+    background:#080808;
+    color:#fff;
+
+    padding:12px;
+
+    border-radius:4px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.25s;
+}
+
+.add-button:hover{
+    background:#555;
+}
+
+/* ================= CUSTOM DESIGN ================= */
+
+.custom-section{
+    margin:0 6% 80px;
+
+    border-radius:8px;
+
+    padding:60px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #050505,
+            #252525
+        );
+
+    color:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    gap:30px;
+}
+
+.custom-section h2{
+    font-size:34px;
+    margin-bottom:12px;
+    letter-spacing:1px;
+}
+
+.custom-section p{
+    color:#bbb;
+    line-height:1.9;
+}
+
+.custom-btn{
+    background:#fff;
+    color:#080808;
+
+    padding:15px 27px;
+
+    border-radius:4px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    white-space:nowrap;
+
+    transition:.25s;
+}
+
+.custom-btn:hover{
+    background:#ccc;
+}
+
+/* ================= WHY ================= */
+
+.why{
+    background:#fff;
+    padding:85px 6%;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.why-card{
+    border:1px solid #ddd;
+    border-radius:7px;
+
+    padding:32px;
+
+    text-align:center;
+
+    transition:.25s;
+}
+
+.why-card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.07);
+}
+
+.why-card .icon{
+    font-size:35px;
+    margin-bottom:14px;
+}
+
+.why-card h3{
+    margin-bottom:10px;
+}
+
+.why-card p{
+    color:#888;
+    font-size:13px;
+    line-height:1.8;
+}
+
+/* ================= REVIEWS ================= */
+
+.reviews{
+    padding:85px 6%;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.review{
+    background:#fff;
+
+    border:1px solid #ddd;
+
+    border-radius:7px;
+
+    padding:27px;
+}
+
+.stars{
+    color:#222;
+    margin-bottom:12px;
+    letter-spacing:2px;
+}
+
+.review p{
+    color:#666;
+    line-height:1.9;
+    font-size:14px;
+}
+
+.review strong{
+    display:block;
+    margin-top:15px;
+}
+
+/* ================= CREATE WEBSITE ================= */
+
+.create{
+    background:#e8e8e8;
+
+    text-align:center;
+
+    padding:85px 20px;
+}
+
+.create small{
+    color:#666;
+
+    font-weight:bold;
+
+    letter-spacing:3px;
+}
+
+.create h2{
+    font-size:38px;
+    margin:14px 0;
+}
+
+.create p{
+    color:#777;
+    margin-bottom:28px;
+}
+
+.create-button{
+    display:inline-block;
+
+    background:#25D366;
+    color:#fff;
+
+    padding:16px 38px;
+
+    border-radius:4px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.25s;
+}
+
+.create-button:hover{
+    background:#1ebe5d;
+
+    transform:translateY(-3px);
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#050505;
+    color:#aaa;
+
+    text-align:center;
+
+    padding:55px 20px;
+}
+
+.footer-logo{
+    color:#fff;
+
+    font-size:30px;
+
+    font-weight:1000;
+
+    letter-spacing:4px;
+
+    margin-bottom:25px;
+}
+
+.footer-logo span{
+    color:#888;
+}
+
+/* OWNER كبير */
+
+.owner-title{
+    color:#fff;
+
+    font-size:22px;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+    margin-bottom:10px;
+}
+
+.owner-name{
+    color:#fff;
+
+    font-size:28px;
+
+    font-weight:1000;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+}
+
+.owner-name span{
+    color:#999;
+}
+
+footer p{
+    font-size:13px;
+}
+
+/* ================= FLOAT WHATSAPP ================= */
+
+.whatsapp-float{
+    position:fixed;
+
+    left:20px;
+    bottom:20px;
+
+    z-index:2000;
+
+    width:58px;
+    height:58px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#25D366;
+    color:#fff;
+
+    text-decoration:none;
+
+    font-size:28px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.2);
+
+    transition:.25s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
+
+/* ================= MODAL ================= */
+
+.modal{
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.72);
+
+    display:none;
+
+    align-items:center;
+    justify-content:center;
+
+    padding:15px;
+
+    z-index:5000;
+}
+
+.modal-box{
+    width:500px;
+    max-width:100%;
+    max-height:92vh;
+
+    overflow-y:auto;
+
+    background:#fff;
+
+    border-radius:8px;
+
+    padding:25px;
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.35);
+}
+
+.modal-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    border-bottom:1px solid #eee;
+
+    padding-bottom:15px;
+
+    margin-bottom:18px;
+}
+
+.modal-head h2{
+    font-size:22px;
+}
+
+.close-modal{
+    border:0;
+
+    background:none;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    color:#777;
+}
+
+.cart-empty{
+    text-align:center;
+
+    color:#999;
+
+    padding:30px 10px;
+}
+
+.cart-item{
+    display:grid;
+
+    grid-template-columns:1fr auto;
+
+    gap:10px;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #eee;
+}
+
+.cart-item-name{
+    font-weight:bold;
+}
+
+.cart-item-details{
+    color:#888;
+
+    font-size:12px;
+
+    margin-top:5px;
+}
+
+.cart-controls{
+    display:flex;
+
+    align-items:center;
+
+    gap:7px;
+
+    margin-top:9px;
+}
+
+.qty-btn{
+    width:28px;
+    height:28px;
+
+    border:1px solid #ddd;
+
+    background:#f5f5f5;
+
+    border-radius:4px;
+
+    cursor:pointer;
+}
+
+.remove-btn{
+    border:0;
+
+    background:none;
+
+    color:#c33;
+
+    cursor:pointer;
+
+    font-size:12px;
+}
+
+.cart-item-price{
+    font-weight:bold;
+
+    color:#111;
+
+    white-space:nowrap;
+}
+
+.total{
+    display:flex;
+
+    align-items:center;
+    justify-content:space-between;
+
+    background:#f5f5f5;
+
+    padding:14px;
+
+    border-radius:5px;
+
+    margin-bottom:18px;
+}
+
+.total strong{
+    color:#111;
+
+    font-size:20px;
+}
+
+.form-group{
+    margin-bottom:13px;
+}
+
+.form-group label{
+    display:block;
+
+    margin-bottom:6px;
+
+    font-size:13px;
+
+    color:#555;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+
+    height:43px;
+
+    border:1px solid #ddd;
+
+    background:#fafafa;
+
+    border-radius:4px;
+
+    padding:0 12px;
+
+    outline:none;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+    border-color:#111;
+}
+
+.order-button{
+    width:100%;
+
+    border:0;
+
+    background:#25D366;
+    color:#fff;
+
+    padding:14px;
+
+    border-radius:4px;
+
+    font-weight:bold;
+
+    font-size:15px;
+
+    cursor:pointer;
+}
+
+.close-button{
+    width:100%;
+
+    border:0;
+
+    background:#eee;
+
+    padding:11px;
+
+    border-radius:4px;
+
+    cursor:pointer;
+
+    margin-top:8px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1100px){
+
+    .products{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    nav{
+        gap:14px;
+    }
+
+    .search input{
+        width:145px;
+    }
+}
+
+@media(max-width:850px){
+
+    header{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav{
+        order:3;
+
+        width:100%;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+    }
+
+    .hero{
+        min-height:500px;
+
+        background:
+            linear-gradient(
+                rgba(245,245,245,.88),
+                rgba(245,245,245,.96)
+            ),
+            url("118.jpg") center/cover;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .features{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .why-grid,
+    .review-grid{
+        grid-template-columns:1fr;
+    }
+
+    .custom-section{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+@media(max-width:550px){
+
+    header{
+        padding:13px;
+    }
+
+    .logo{
+        font-size:23px;
+    }
+
+    .header-actions{
+        width:100%;
+        justify-content:center;
+    }
+
+    .search input{
+        width:150px;
+    }
+
+    .hero{
+        padding:50px 20px;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .section{
+        padding:60px 12px;
+    }
+
+    .section-heading h2{
+        font-size:29px;
+    }
+
+    .products{
+        gap:10px;
+    }
+
+    .product-image{
+        height:235px;
+    }
+
+    .product-info{
+        padding:12px 9px;
+    }
+
+    .product-info h3{
+        font-size:14px;
+    }
+
+    .new-price{
+        font-size:18px;
+    }
+
+    .old-price{
+        font-size:11px;
+    }
+
+    .custom-section{
+        margin:0 12px 55px;
+        padding:40px 20px;
+    }
+
+    .custom-section h2{
+        font-size:26px;
+    }
+
+    .create h2{
+        font-size:29px;
+    }
+
+    .owner-title{
+        font-size:19px;
+    }
+
+    .owner-name{
+        font-size:23px;
+    }
+}
+
+@media(max-width:370px){
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .product-image{
+        height:320px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    VOID LINE
+    &nbsp; | &nbsp;
+    <span>NEW COLLECTION 2026</span>
+    &nbsp; | &nbsp;
+    DESIGNED FOR YOUR STYLE
+</div>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        VOID <span>LINE</span>
+    </div>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#products">المتجر</a>
+        <a href="#why">عن البراند</a>
+        <a href="#custom">تصميم خاص</a>
+        <a href="#create">إنشاء موقع</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <div class="search">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="ابحث عن منتج..."
+                oninput="searchProducts()"
+            >
+        </div>
+
+        <button
+            class="cart-button"
+            onclick="openCart()"
+        >
+            🛒 السلة
+            (<span id="cartCount">0</span>)
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            VOID LINE — 2026
+        </div>
+
+        <h1>
+            YOUR STYLE.
+            <span>YOUR LINE.</span>
+        </h1>
+
+        <p>
+            اكتشف أحدث قطع VOID LINE،
+            اختار التصميم اللي يعبر عنك،
+            وخلي ستايلك يتكلم عنك.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a
+                href="#products"
+                class="primary-btn"
+            >
+                اكتشف المجموعة
+            </a>
+
+            <a
+                href="https://wa.me/201080673910"
+                target="_blank"
+                class="whatsapp-btn"
+            >
+                💬 تواصل معنا
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="features">
+
+    <div class="feature">
+
+        <div class="feature-icon">❄️</div>
+
+        <h3>
+            تصاميم شتوية
+        </h3>
+
+        <p>
+            متاح تصميم شتوي
+        </p>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">👕</div>
+
+        <h3>
+            Fits
+        </h3>
+
+        <p>
+            بوكس فيت وأوفر سايز
+        </p>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">🎨</div>
+
+        <h3>
+            Custom Design
+        </h3>
+
+        <p>
+            متاح عمل تصاميم خاصة
+        </p>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">📱</div>
+
+        <h3>
+            Easy Order
+        </h3>
+
+        <p>
+            اطلب مباشرة عبر واتساب
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section
+    class="section"
+    id="products"
+>
+
+    <div class="section-heading">
+
+        <small>
+            VOID LINE COLLECTION
+        </small>
+
+        <h2>
+            اختار الـ LOOK بتاعك
+        </h2>
+
+        <p>
+            اكتشف مجموعتنا الجديدة
+        </p>
+
+    </div>
+
+
+    <div class="filters">
+
+        <button
+            class="filter-btn active"
+            onclick="filterProducts('all',this)"
+        >
+            الكل
+        </button>
+
+        <button
+            class="filter-btn"
+            onclick="filterProducts('550',this)"
+        >
+            550 جنيه
+        </button>
+
+        <button
+            class="filter-btn"
+            onclick="filterProducts('premium',this)"
+        >
+            Premium
+        </button>
+
+    </div>
+
+
+    <div
+        class="products"
+        id="productsContainer"
+    >
+
+        <!-- 111 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 111"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="111.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 111
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 111',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 112 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 112"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="112.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 112
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 112',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 113 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 113"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="113.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 113
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 113',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 114 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 114"
+            data-price="650"
+            data-type="premium"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="114.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    PREMIUM
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 114
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        750 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        650 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 114',650)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 115 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 115"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="115.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 115
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 115',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 116 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 116"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="116.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 116
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 116',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 117 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 117"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="117.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 117
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 117',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 118 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 118"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="118.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 118
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 118',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 119 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 119"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="119.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 119
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 119',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 120 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 120"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="120.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 120
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 120',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 121 -->
+
+        <div
+            class="product"
+            data-name="تيشيرت 121"
+            data-price="550"
+        >
+
+            <div class="product-image">
+
+                <img
+                    src="121.jpg"
+                    alt="VOID LINE"
+                >
+
+                <div class="badge">
+                    NEW
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    VOID LINE — 121
+                </h3>
+
+                <div class="winter">
+                    ❄️ متاح تصميم شتوي
+                </div>
+
+                <div class="fit">
+                    متاح بوكس فيت وأوفر سايز
+                </div>
+
+                <div class="special">
+                    🎨 متاح عمل تصاميم خاصة
+                </div>
+
+                <div class="price-row">
+
+                    <span class="old-price">
+                        600 جنيه
+                    </span>
+
+                    <span class="new-price">
+                        550 جنيه
+                    </span>
+
+                </div>
+
+                <button
+                    class="add-button"
+                    onclick="addToCart('VOID LINE — 121',550)"
+                >
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CUSTOM -->
+
+<section
+    class="custom-section"
+    id="custom"
+>
+
+    <div>
+
+        <h2>
+            عندك تصميم في دماغك؟
+        </h2>
+
+        <p>
+            VOID LINE بتوفر إمكانية عمل تصميمات خاصة حسب فكرتك.
+            ابعتلنا فكرتك على واتساب.
+        </p>
+
+    </div>
+
+    <a
+        href="https://wa.me/201080673910"
+        target="_blank"
+        class="custom-btn"
+    >
+        🎨 اطلب تصميم خاص
+    </a>
+
+</section>
+
+
+<!-- WHY -->
+
+<section
+    class="why"
+    id="why"
+>
+
+    <div class="section-heading">
+
+        <small>
+            ABOUT VOID LINE
+        </small>
+
+        <h2>
+            ليه VOID LINE؟
+        </h2>
+
+        <p>
+            ستايل مختلف معمول عشان يعبر عنك
+        </p>
+
+    </div>
+
+
+    <div class="why-grid">
+
+        <div class="why-card">
+
+            <div class="icon">
+                👕
+            </div>
+
+            <h3>
+                ستايل مختلف
+            </h3>
+
+            <p>
+                تصميمات عصرية تناسب
+                الـ Streetwear والـ Casual style.
+            </p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <div class="icon">
+                🎨
+            </div>
+
+            <h3>
+                Custom Designs
+            </h3>
+
+            <p>
+                متاح تنفيذ تصميمات خاصة
+                حسب فكرتك.
+            </p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <div class="icon">
+                ⚡
+            </div>
+
+            <h3>
+                طلب سريع
+            </h3>
+
+            <p>
+                اختار المنتج والمقاس واللون
+                وابعت الطلب على واتساب.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+
+    <div class="section-heading">
+
+        <small>
+            VOID LINE CUSTOMERS
+        </small>
+
+        <h2>
+            آراء العملاء
+        </h2>
+
+    </div>
+
+
+    <div class="review-grid">
+
+        <div class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                التصميم شكله جامد جدًا
+                والخامة ممتازة.
+            </p>
+
+            <strong>
+                عميل VOID LINE
+            </strong>
+
+        </div>
+
+
+        <div class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                أكتر حاجة عجبتني إن فيه
+                إمكانية أطلب تصميم خاص.
+            </p>
+
+            <strong>
+                عميل VOID LINE
+            </strong>
+
+        </div>
+
+
+        <div class="review">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                الموقع سهل جدًا والطلب
+                على واتساب سريع.
+            </p>
+
+            <strong>
+                عميل VOID LINE
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CREATE WEBSITE -->
+
+<section
+    class="create"
+    id="create"
+>
+
+    <small>
+        WEBSITE SERVICE
+    </small>
+
+    <h2>
+        عايز تعمل موقع زي ده؟
+    </h2>
+
+    <p>
+        نقدر نعملك موقع احترافي خاص ببراندك أو منتجاتك.
+    </p>
+
+    <a
+        href="https://wa.me/201027426514?text=%D8%A7%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9"
+        target="_blank"
+        class="create-button"
+    >
+        📱 لإنشاء موقع اضغط هنا
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        VOID LINE
+    </div>
+
+    <div class="owner-title">
+        OWNER
+    </div>
+
+    <div class="owner-name">
+        KARIM KHALED
+        <span>&amp; PARTNER</span>
+    </div>
+
+    <p>
+        VOID LINE — YOUR STYLE. YOUR LINE.
+    </p>
+
+    <br>
+
+    <p>
+        جميع الحقوق محفوظة © 2026
+    </p>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+
+<a
+    href="https://wa.me/201080673910"
+    target="_blank"
+    class="whatsapp-float"
+    title="VOID LINE WhatsApp"
+>
+    💬
+</a>
+
+
+<!-- CART MODAL -->
+
+<div
+    class="modal"
+    id="cartModal"
+>
+
+    <div class="modal-box">
+
+        <div class="modal-head">
+
+            <h2>
+                VOID LINE 🛒
+            </h2>
+
+            <button
+                class="close-modal"
+                onclick="closeCart()"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            id="cartItems"
+        >
+
+            <div class="cart-empty">
+                السلة فارغة حالياً
+            </div>
+
+        </div>
+
+
+        <div
+            class="total"
+            id="totalBox"
+            style="display:none;"
+        >
+
+            <span>
+                الإجمالي
+            </span>
+
+            <strong>
+                <span id="totalPrice">
+                    0
+                </span>
+                جنيه
+            </strong>
+
+        </div>
+
+
+        <div
+            id="orderForm"
+            style="display:none;"
+        >
+
+            <div class="form-group">
+
+                <label>
+                    الاسم الكامل
+                </label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="اكتب اسمك"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    رقم الهاتف
+                </label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="01xxxxxxxxx"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    المقاس
+                </label>
+
+                <select id="customerSize">
+
+                    <option value="بوكس فيت">
+                        بوكس فيت
+                    </option>
+
+                    <option value="أوفر سايز">
+                        أوفر سايز
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    اللون
+                </label>
+
+                <input
+                    type="text"
+                    id="customerColor"
+                    placeholder="مثال: أسود"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    ملاحظات إضافية
+                </label>
+
+                <input
+                    type="text"
+                    id="customerNotes"
+                    placeholder="أي ملاحظات"
+                >
+
+            </div>
+
+
+            <button
+                class="order-button"
+                onclick="sendOrder()"
+            >
+                📱 إرسال الطلب عبر واتساب
+            </button>
+
+        </div>
+
+
+        <button
+            class="close-button"
+            onclick="closeCart()"
+        >
+            إغلاق
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+let cart = [];
+
+
+/* ADD */
+
+function addToCart(name,price){
+
+    const existing =
+        cart.find(item => item.name === name);
+
+    if(existing){
+
+        existing.quantity++;
+
+    }else{
+
+        cart.push({
+            name:name,
+            price:price,
+            quantity:1
+        });
+
+    }
+
+    updateCart();
+
+}
+
+
+/* UPDATE */
+
+function updateCart(){
+
+    document.getElementById("cartCount").innerText =
+        cart.reduce(
+            (sum,item)=>sum+item.quantity,
+            0
+        );
+
+
+    const container =
+        document.getElementById("cartItems");
+
+    const form =
+        document.getElementById("orderForm");
+
+    const totalBox =
+        document.getElementById("totalBox");
+
+
+    if(cart.length === 0){
+
+        container.innerHTML = `
+            <div class="cart-empty">
+                السلة فارغة حالياً 🛒
+            </div>
+        `;
+
+        form.style.display="none";
+        totalBox.style.display="none";
+
+        return;
+    }
+
+
+    let html="";
+    let total=0;
+
+
+    cart.forEach((item,index)=>{
+
+        const itemTotal =
+            item.price * item.quantity;
+
+        total += itemTotal;
+
+
+        html += `
+
+            <div class="cart-item">
+
+                <div>
+
+                    <div class="cart-item-name">
+                        ${item.name}
+                    </div>
+
+                    <div class="cart-item-details">
+                        ${item.price} جنيه للقطعة
+                    </div>
+
+                    <div class="cart-controls">
+
+                        <button
+                            class="qty-btn"
+                            onclick="changeQuantity(${index},-1)"
+                        >
+                            −
+                        </button>
+
+                        <strong>
+                            ${item.quantity}
+                        </strong>
+
+                        <button
+                            class="qty-btn"
+                            onclick="changeQuantity(${index},1)"
+                        >
+                            +
+                        </button>
+
+                        <button
+                            class="remove-btn"
+                            onclick="removeItem(${index})"
+                        >
+                            حذف
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="cart-item-price">
+                    ${itemTotal} جنيه
+                </div>
+
+            </div>
+
+        `;
+
+    });
+
+
+    container.innerHTML=html;
+
+    document.getElementById("totalPrice").innerText=total;
+
+    form.style.display="block";
+    totalBox.style.display="flex";
+}
+
+
+/* QUANTITY */
+
+function changeQuantity(index,change){
+
+    cart[index].quantity += change;
+
+    if(cart[index].quantity <= 0){
+
+        cart.splice(index,1);
+
+    }
+
+    updateCart();
+}
+
+
+/* REMOVE */
+
+function removeItem(index){
+
+    cart.splice(index,1);
+
+    updateCart();
+}
+
+
+/* OPEN */
+
+function openCart(){
+
+    document
+        .getElementById("cartModal")
+        .style.display="flex";
+
+    updateCart();
+}
+
+
+/* CLOSE */
+
+function closeCart(){
+
+    document
+        .getElementById("cartModal")
+        .style.display="none";
+}
+
+
+/* SEND ORDER */
+
+function sendOrder(){
+
+    if(cart.length===0){
+
+        alert("السلة فارغة.");
+
+        return;
+    }
+
+
+    const name =
+        document
+        .getElementById("customerName")
+        .value.trim();
+
+
+    const phone =
+        document
+        .getElementById("customerPhone")
+        .value.trim();
+
+
+    const size =
+        document
+        .getElementById("customerSize")
+        .value;
+
+
+    const color =
+        document
+        .getElementById("customerColor")
+        .value.trim();
+
+
+    const notes =
+        document
+        .getElementById("customerNotes")
+        .value.trim();
+
+
+    if(!name || !phone || !color){
+
+        alert(
+            "من فضلك اكتب الاسم ورقم الهاتف واللون."
+        );
+
+        return;
+    }
+
+
+    let products="";
+    let total=0;
+
+
+    cart.forEach(item=>{
+
+        const itemTotal =
+            item.price * item.quantity;
+
+        total += itemTotal;
+
+        products +=
+            "• "+
+            item.name+
+            " × "+
+            item.quantity+
+            " = "+
+            itemTotal+
+            " جنيه\n";
+
+    });
+
+
+    const message =
+
+`طلب جديد من VOID LINE
+
+المنتجات:
+${products}
+
+الإجمالي: ${total} جنيه
+
+بيانات العميل:
+الاسم: ${name}
+رقم الهاتف: ${phone}
+المقاس: ${size}
+اللون: ${color}
+الملاحظات: ${notes || "لا توجد"}
+
+VOID LINE
+YOUR STYLE. YOUR LINE.`;
+
+
+    const storeNumber =
+        "201080673910";
+
+
+    const url =
+        "https://wa.me/"+
+        storeNumber+
+        "?text="+
+        encodeURIComponent(message);
+
+
+    window.open(url,"_blank");
+}
+
+
+/* SEARCH */
+
+function searchProducts(){
+
+    const value =
+        document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase()
+        .trim();
+
+
+    const products =
+        document.querySelectorAll(".product");
+
+
+    products.forEach(product=>{
+
+        const name =
+            product
+            .getAttribute("data-name")
+            .toLowerCase();
+
+
+        product.style.display =
+            name.includes(value)
+            ? ""
+            : "none";
+
+    });
+
+}
+
+
+/* FILTER */
+
+function filterProducts(type,button){
+
+    document
+        .querySelectorAll(".filter-btn")
+        .forEach(btn=>{
+            btn.classList.remove("active");
+        });
+
+
+    button.classList.add("active");
+
+
+    document
+        .getElementById("searchInput")
+        .value="";
+
+
+    const products =
+        document.querySelectorAll(".product");
+
+
+    products.forEach(product=>{
+
+        const price =
+            product.getAttribute("data-price");
+
+        const productType =
+            product.getAttribute("data-type");
+
+
+        let show=false;
+
+
+        if(type==="all"){
+
+            show=true;
+
+        }
+
+        else if(type==="550"){
+
+            show=price==="550";
+
+        }
+
+        else if(type==="premium"){
+
+            show=productType==="premium";
+
+        }
+
+
+        product.style.display =
+            show ? "" : "none";
+
+    });
+
+}
+
+
+/* CLOSE WHEN CLICK OUTSIDE */
+
+document
+    .getElementById("cartModal")
+    .addEventListener(
+        "click",
+        function(e){
+
+            if(e.target===this){
+
+                closeCart();
+
+            }
+
+        }
+    );
+
+</script>
+
+</body>
+</html>
